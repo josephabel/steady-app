@@ -50,10 +50,10 @@
   <header>
     <h1>Privacy Policy</h1>
     <p class="meta">Steady</p>
-    <p class="meta">Effective date: June 8, 2026 · Last updated: November 9, 2026</p>
+    <p class="meta">Effective date: June 8, 2026 · Last updated: December 1, 2026</p>
   </header>
 
-  <p class="lede">Steady (“the app,” “we,” “us”) is an iOS app that helps you understand your own glucose, insulin, carbohydrate, and activity data. This policy explains what data the app handles and how. In plain terms: <strong>your health data stays on your device.</strong> We do not operate servers that collect, store, or analyze your health data, and we do not sell or share your data for advertising.</p>
+  <p class="lede">Steady (“the app,” “we,” “us”) is an iOS app that helps you understand your own glucose, insulin, carbohydrate, and activity data. This policy explains what data the app handles and how. In plain terms: <strong>your health data stays on your device</strong> unless you choose to send it, for example by running the optional AI Analysis. We do not operate servers that collect, store, or analyze your health data, and we do not sell or share your data for advertising.</p>
 
   <h2>Who we are</h2>
   <p>Steady is developed by Joseph Abel, an independent developer, who is responsible for this app and this policy. For any privacy questions or requests, contact: <strong><a href="mailto:steady.diabetes@gmail.com">steady.diabetes@gmail.com</a></strong>.</p>
@@ -81,17 +81,22 @@
     <li><strong>Files you choose to export or share.</strong> When you export a report (PDF, Excel, or similar) or share it, the resulting file is handled by iOS and whatever destination you pick (Messages, Mail, Files, etc.). That sharing is started by you, and where the file goes is your choice.</li>
     <li><strong>Feedback you choose to send.</strong> If you tap a feedback link, the app opens your email app or a feedback form. Only what you choose to write or attach is sent.</li>
     <li><strong>Anonymous usage analytics</strong>, described under “Tracking and analytics” below. These never include health data.</li>
+    <li><strong>AI Analysis, if you run it.</strong> A summary of your data is sent to Anthropic PBC, as described under “AI Analysis (optional)” below.</li>
     <li><strong>In-app announcements.</strong> When you open the app, it downloads a small announcements file from our website (hosted by GitHub Pages) so we can show occasional notices, such as new features or feedback requests. No data about you or your health is sent; as with any website, the host can see your device’s IP address.</li>
   </ul>
   <p>Aside from the above, the app makes no network requests with your health data.</p>
-  <p><strong>AI Analysis.</strong> The app contains an “AI Analysis” screen that is not available to users in the current version. If it is offered in a future version, it will only run when you ask it to, it will explain what data it sends and to whom, and this policy will be updated before then.</p>
+  <h2 id="ai-analysis">AI Analysis (optional)</h2>
+  <p>Steady includes an optional AI Analysis feature. It does nothing until you start it. Before your first analysis, the app explains what is sent and asks for your consent, and it asks you to confirm each run.</p>
+  <p>When you run an analysis, your iPhone builds a summary of the period you choose: glucose statistics and readings, insulin, carbohydrates, workouts and steps, the notes and events you logged, and any question you type. Your iPhone sends that summary directly to <strong>Anthropic PBC</strong>, the company that provides the AI model, and receives the result. The summary does not include your name, email address, Apple ID or device names. Notes and questions are sent as you wrote them, so leave out anything you don’t want shared.</p>
+  <p>Anthropic processes the summary only to return your analysis. Under Anthropic’s <a href="https://www.anthropic.com/legal/commercial-terms">Commercial Terms</a>, Anthropic may not use it to train its models. Anthropic automatically deletes it within 30 days, unless it is flagged for violating Anthropic’s Usage Policy or must be kept by law (<a href="https://privacy.claude.com/en/articles/7996866-how-long-do-you-store-my-organization-s-data">Anthropic’s retention details</a>). The result is stored on your device.</p>
+  <p>To give each person a limited number of free analyses per month, the app also contacts our allowance server (hosted by Cloudflare). It receives an anonymous ID for your installation, created with Apple’s App Attest so the server can confirm the request comes from the genuine Steady app, and counts of analyses and of AI processing used. It never receives your health data, notes or results.</p>
 
   <h2>How HealthKit data is handled</h2>
   <p>In keeping with Apple’s requirements, data obtained through HealthKit is:</p>
   <ul>
     <li>used only to provide the app’s features to you (showing patterns, trends, and analyses of your own data);</li>
     <li><strong>never</strong> used for advertising or any use-based data mining;</li>
-    <li><strong>never</strong> sold or shared with third parties; and</li>
+    <li><strong>never</strong> sold, and shared with a third party only when you run AI Analysis, and then only with Anthropic PBC to produce your analysis; and</li>
     <li><strong>never</strong> stored in iCloud by the app.</li>
   </ul>
 
@@ -108,7 +113,7 @@
   </ul>
 
   <h2>If you are in the European Union or the United Kingdom</h2>
-  <p>Because your health data is processed on your own device and is not sent to us, we do not hold your health data. The only data we receive is the anonymous usage analytics described above, which you can turn off at any time, and anything you choose to send us (such as a feedback email). You can contact us at the address below with any request about your data. You also have the right to complain to your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">cnil.fr</a>).</p>
+  <p>Your health data is processed on your own device and is not sent to us, so we do not hold your health data. If you run AI Analysis, a summary is sent from your device to Anthropic PBC with your explicit consent, as described above. The only data we receive is the anonymous usage analytics described above, which you can turn off at any time, the anonymous AI Analysis allowance counts, and anything you choose to send us (such as a feedback email). You can contact us at the address below with any request about your data. You also have the right to complain to your data protection authority (in France, the CNIL: <a href="https://www.cnil.fr">cnil.fr</a>).</p>
 
   <h2>Medical disclaimer</h2>
   <p>Steady is an informational tool for reviewing your own data. It is not a medical device and does not provide medical advice, diagnosis, or treatment. Always consult a qualified healthcare professional before making decisions about your diabetes management.</p>
